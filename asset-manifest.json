@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/Marcos-Lopes117/react-agro-uai.git/static/css/main.6536640b.css",
-    "main.js": "/Marcos-Lopes117/react-agro-uai.git/static/js/main.54bda464.js",
-    "static/js/453.39dd052f.chunk.js": "/Marcos-Lopes117/react-agro-uai.git/static/js/453.39dd052f.chunk.js",
-    "static/media/logo.png": "/Marcos-Lopes117/react-agro-uai.git/static/media/logo.e0ac236279ad9652f647.png",
-    "index.html": "/Marcos-Lopes117/react-agro-uai.git/index.html",
-    "main.6536640b.css.map": "/Marcos-Lopes117/react-agro-uai.git/static/css/main.6536640b.css.map",
-    "main.54bda464.js.map": "/Marcos-Lopes117/react-agro-uai.git/static/js/main.54bda464.js.map",
-    "453.39dd052f.chunk.js.map": "/Marcos-Lopes117/react-agro-uai.git/static/js/453.39dd052f.chunk.js.map"
+    "main.css": "/react-agro-uai/static/css/main.6536640b.css",
+    "main.js": "/react-agro-uai/static/js/main.8c76b027.js",
+    "static/js/453.39dd052f.chunk.js": "/react-agro-uai/static/js/453.39dd052f.chunk.js",
+    "static/media/logo.png": "/react-agro-uai/static/media/logo.e0ac236279ad9652f647.png",
+    "index.html": "/react-agro-uai/index.html",
+    "main.6536640b.css.map": "/react-agro-uai/static/css/main.6536640b.css.map",
+    "main.8c76b027.js.map": "/react-agro-uai/static/js/main.8c76b027.js.map",
+    "453.39dd052f.chunk.js.map": "/react-agro-uai/static/js/453.39dd052f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6536640b.css",
-    "static/js/main.54bda464.js"
+    "static/js/main.8c76b027.js"
   ]
 }
